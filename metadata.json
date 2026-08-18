@@ -1,0 +1,6 @@
+{
+  "name": "ChinaOnlineBD - Wholesale Sourcing & Clothing Catalog",
+  "description": "Cross-border wholesale clothing & product sourcing platform clone for Bangladesh retailers with 1688/Taobao direct factory catalog, visual image search, and WhatsApp B2B inquiry desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
